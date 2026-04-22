@@ -3,7 +3,7 @@ import axios from 'axios'
 function Index({product}) {
      const handleCheckout = async()=>{
          try{ 
-            const response = await axios.post('http://localhost:4000/create-checkout-session',{
+            const response = await axios.post('https://backend-of-e-commerce-production.up.railway.app/create-checkout-session',{
                  product, })
                   window.location.href = response.data.url;
                  }catch(error){ 
